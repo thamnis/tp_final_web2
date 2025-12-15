@@ -11,7 +11,7 @@ Etudiants ayant participés :
 
 ## Comment l'utiliser (basiquement)
 
-Après avoir démarré les serveur web et base de donnée (XAMPP, Apache, nginx, ou autre), importez la base de donnée fourine et allez à [http://127.0.0.1/php/build_user.php](`http://127.0.0.1/static/page/build_user.html). Pour avoir les infos à entrer dans la base de donnée pour créer un utilisateur.
+Après avoir démarré les serveur web et base de donnée (XAMPP, Apache, nginx, ou autre), importez la base de donnée fourine et allez à [http://127.0.0.1/php/build_user.php](http://127.0.0.1/static/page/build_user.html). Pour avoir les infos à entrer dans la base de donnée pour créer un utilisateur.
 
 Vous pouvez désormais avoir la liste de vos prospects à l'adresse [http://127.0.0.1/php/login.php](http://127.0.0.1/php/login.php).
 
