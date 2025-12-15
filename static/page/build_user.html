@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/static/img/darwin.png" type="image/x-icon">
+    <title>PHrosPector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header>
+        <img src="/static/img/darwin.png" alt="Darwin the Prospector">
+        <h3>PHrosPector | Build User</h3>
+    </header>
+
+    <main class="main-content">
+        <form action="/php/build_user.php" method="post">
+            <p>Build user</p>
+            <label for="username">Nom d'utilisateur</label>
+            <input type="text" name="username" id="username" placeholder="Nom d'utilisateur" required>
+            <br>
+            <label for="password">Mot de passe</label>
+            <input type="password" name="password" id="password" placeholder="Mot de passe" required>
+            <br>
+            <label for="password">Confirmer le mot de passe</label>
+            <input type="password" name="password" id="password" placeholder="Confirmation de mot de passe" required>
+            <br>
+            <div class="sub-div">
+                <input type="submit" value="Build!">
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 PHrosPector &#8226; Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

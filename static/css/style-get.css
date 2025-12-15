@@ -1,0 +1,171 @@
+* {
+    text-align: center;
+}
+
+body {
+    background-color: #fafafa;
+    color: #333;
+    min-height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1rem 2rem;
+    background-color: #333;
+    color: #fff;
+}
+
+header img {
+    width: 3rem;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+}
+
+form {
+    width: 100%;
+    max-width: 22rem; 
+    padding: 1rem;
+    background-color: #fff;
+    border: 0.1rem solid #ddd;
+    box-shadow: 0 0.1rem 0.3rem rgba(0, 0, 0, 0.1);
+}
+
+.form-add {
+    display: flex;
+    align-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    padding: 0.5rem;
+} 
+
+.form-add input {
+    margin: 0.5rem;
+}
+
+.form-export {
+    margin: 1rem;
+
+}
+
+.form-export button {
+    margin: auto;
+}
+
+input[type="text"], input[type="email"] {
+    overflow: hidden;
+    width: 100%;
+    padding: 0.5rem;
+    border: 0.1rem solid #ddd;
+    border-radius: 0.2rem;
+    background-color: #fafafa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input[type="text"]:focus, input[type="email"]:focus {
+    border-color: #f0a500;
+    box-shadow: 0 0 0.3rem rgba(240, 165, 0, 0.5);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 0.6rem;
+    background-color: #333;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 0.2rem;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    color: #fafafa;
+    font-weight: bold;
+    transform: scale(1.02);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+}
+
+table th, table td {
+    padding: 0.5rem;
+    text-align: left;
+    border-bottom: 0.1rem solid #ddd;
+}
+
+table th {
+    background-color: #333;
+    color: #fff;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #f00;
+    cursor: pointer;
+    font-size: larger;
+    font-weight: bolder;
+}
+
+.delete-btn:hover {
+    color: #fff;
+    background-color: #f00;
+}
+
+/* Action Buttons */
+.action-btn {
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+    margin-right: 0.5rem;
+    border-radius: 0.2rem;
+}
+
+.action-btn:hover {
+    background-color: #f0a500;
+}
+
+.line {
+    max-width: fit-content;
+    padding: 0;
+    background: none;
+    border:none;
+    box-shadow: none;    
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+.yt {
+    background-color: #f00;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/static/img/darwin.png" type="image/x-icon">
+    <title>PHrosPector</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+    <header>
+        <h3>PHrosPector</h3>
+        <img src="/static/img/darwin.png" alt="Darwin the Prospector">
+    </header>
+
+    <main class="main-content">
+        <form action="/php/post.php" method="post">
+            <p>Inscrivez-vous pour obtenir des avantages.</p>
+            <label for="name">Votre prénom</label>
+            <input type="text" name="name" id="name" placeholder="Noura" required>
+            <br>
+            <label for="email">Votre email</label>
+            <input type="email" name="email" id="email" placeholder="noura@icloud.com" required>
+            <br>
+            <div class="sub-div">
+                <input type="submit" value="S'inscrire">
+            </div>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 PHrosPector &#8226; Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
